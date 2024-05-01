@@ -1,4 +1,4 @@
-#User Token Scopes
+# User Token Scopes
 | OAuth Scope | Description |
 | --- | --- |
 | [channels:history](https://api.slack.com/scopes/channels:history) | List all new or modified files |
